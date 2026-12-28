@@ -1,0 +1,10 @@
+name "*Unspinals Your Spinals*"
+version 1.0.0
+authors
+	Tau
+tags
+	weapons
+	low effort
+about "Spinals aren't real they can't hurt you."
+about "https://github.com/Taumans/EndlessSkyUnspinalsYourSpinals"
+about "plugins"

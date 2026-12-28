@@ -1,0 +1,14 @@
+outfit "Dragonflame Cannon"
+	"spinal mount" 0
+
+outfit "Ember Tear"
+	"spinal mount" 0
+
+outfit "Plasmadyne Scoop"
+	"spinal mount" 0
+
+outfit "Microbot Grinder"
+	"spinal mount" 0
+
+outfit `"Tijra" Heirloom Lance`
+	"spinal mount" 0
